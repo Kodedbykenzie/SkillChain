@@ -1,0 +1,27 @@
+{
+  "name": "skillchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Blockchain-based student skill monetization and escrow payment platform",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "demo": "hardhat run scripts/local-demo.ts",
+    "deploy:local": "hardhat ignition deploy ignition/modules/SkillChain.ts",
+    "deploy:sepolia": "hardhat ignition deploy ignition/modules/SkillChain.ts --network sepolia",
+    "verify:sepolia": "hardhat ignition deploy ignition/modules/SkillChain.ts --network sepolia --verify",
+    "interact:sepolia": "hardhat run scripts/interact-sepolia.ts --network sepolia"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.7",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.15.0",
+    "chai": "^5.2.0",
+    "hardhat": "^3.11.0",
+    "typescript": "^5.8.3"
+  }
+}
